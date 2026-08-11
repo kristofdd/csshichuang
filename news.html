@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#0a0a0f">
+    <meta name="color-scheme" content="dark light">
+    <title>Studio Notes — csshichuang | Updates, Releases, Engineering Writing</title>
+    <meta name="description" content="Studio notes from csshichuang.com: product releases, App Store updates, engineering writing on procedural generation, local-first architecture, privacy engineering, and immersive interaction design.">
+    <meta name="keywords" content="csshichuang news, app release notes, indie studio updates, procedural generation blog, privacy engineering articles, app development Sheffield">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="author" content="csshichuang.com">
+    <link rel="canonical" href="https://csshichuang.com/news.html">
+    <link rel="alternate" hreflang="en" href="https://csshichuang.com/news.html">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="apple-touch-icon" href="images/favicon.svg">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Studio Notes — csshichuang">
+    <meta property="og:description" content="Product releases, engineering writing on procedural generation, local-first architecture, privacy engineering.">
+    <meta property="og:url" content="https://csshichuang.com/news.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Studio Notes — csshichuang">
+    <meta name="twitter:description" content="Product releases, engineering writing on procedural generation, local-first architecture, privacy engineering.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/page.css">
+</head>
+<body>
+
+    <div class="bg-grid"></div>
+    <div class="bg-orb one"></div>
+    <div class="bg-orb two"></div>
+    <div class="bg-orb three"></div>
+    <div class="bg-noise"></div>
+    <div class="scroll-progress" data-progress></div>
+
+    <header class="topbar">
+        <div class="topbar-inner">
+            <a href="index.html" class="brand" aria-label="csshichuang home">
+                <img class="brand-logo" src="images/logo.svg" alt="">
+                <span class="brand-name">css<span>hichuang</span></span>
+                <span class="brand-tag">/ studio</span>
+            </a>
+            <nav class="nav" data-nav aria-label="Primary">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="advantages.html">Advantages</a>
+                <a href="news.html" class="active">Studio</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="nav-tools">
+                <button class="lang-btn" aria-label="Language">EN · USD</button>
+                <button class="icon-btn" data-theme-toggle aria-label="Toggle theme"></button>
+                <button class="icon-btn menu-btn" data-menu-btn aria-label="Open menu" aria-expanded="false">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span class="sep">/</span>
+                <span>Studio Notes</span>
+            </div>
+            <h1>Studio <em>notes</em>.</h1>
+            <p class="lead">Release announcements, engineering writing, and the occasional manifesto from the studio. We publish when we have something to say, not on a schedule.</p>
+        </section>
+
+        <section class="section">
+            <div class="section-head reveal">
+                <div class="label">/ 01 — Recent updates</div>
+                <h2>Latest from <em>the studio</em>.</h2>
+            </div>
+            <div class="news-list">
+                <a href="contact.html" class="news-item reveal">
+                    <div class="date">
+                        <span class="d">14</span>
+                        Aug · 2025
+                    </div>
+                    <div class="content">
+                        <div class="meta">
+                            <span class="tag">RELEASE</span>
+                            <span class="tag">iOS</span>
+                        </div>
+                        <h3>Multi-track Audio Editor v3.4 — Apple Silicon pipeline &amp; MFi controller support</h3>
+                        <p>We rebuilt the DSP graph on top of Apple's v3 Audio Unit host APIs. Lower latency, smarter CPU use, and a new class-compliant MIDI layer for hardware controllers.</p>
+                    </div>
+                    <div class="side">
+                        <span class="tag">6 min read</span>
+                        <span class="arrow">&rarr;</span>
+                    </div>
+                </a>
+                <a href="contact.html" class="news-item reveal">
+                    <div class="date">
+                        <span class="d">02</span>
+                        Aug · 2025
+                    </div>
+                    <div class="content">
+                        <div class="meta">
+                            <span class="tag">WRITING</span>
+                            <span class="tag">PRIVACY</span>
+                        </div>
+                        <h3>Why we removed the analytics SDK from every app in our catalogue</h3>
+                        <p>A short essay on the cost of telemetry, the moral weight of consent dialogs, and what we did instead. Includes the diff that made the difference.</p>
+                    </div>
+                    <div class="side">
+                        <span class="tag">9 min read</span>
+                        <span class="arrow">&rarr;</span>
+                    </div>
+                </a>
+                <a href="contact.html" class="news-item reveal">
+                    <div class="date">
+                        <span class="d">19</span>
+                        Jul · 2025
+                    </div>
+                    <div class="content">
+                        <div class="meta">
+                            <span class="tag">RELEASE</span>
+                            <span class="tag">iOS / ANDROID</span>
+                        </div>
+                        <h3>Ingredient Freshness Tracker v1.8 — multi-language support &amp; per-region shelf data</h3>
+                        <p>The freshness database now covers 14 EU and APAC regions. Notifications respect Do Not Disturb, and the entire app is fully offline on first launch.</p>
+                    </div>
+                    <div class="side">
+                        <span class="tag">4 min read</span>
+                        <span class="arrow">&rarr;</span>
+                    </div>
+                </a>
+                <a href="contact.html" class="news-item reveal">
+                    <div class="date">
+                        <span class="d">30</span>
+                        Jun · 2025
+                    </div>
+                    <div class="content">
+                        <div class="meta">
+                            <span class="tag">WRITING</span>
+                            <span class="tag">DESIGN</span>
+                        </div>
+                        <h3>The case for the empty screen: a quiet theory of mobile UI</h3>
+                        <p>An argument for restraint. Why the most respectful interface is the one that disappears, and how we apply that thinking in our own work.</p>
+                    </div>
+                    <div class="side">
+                        <span class="tag">11 min read</span>
+                        <span class="arrow">&rarr;</span>
+                    </div>
+                </a>
+                <a href="contact.html" class="news-item reveal">
+                    <div class="date">
+                        <span class="d">12</span>
+                        Jun · 2025
+                    </div>
+                    <div class="content">
+                        <div class="meta">
+                            <span class="tag">RELEASE</span>
+                            <span class="tag">iOS</span>
+                        </div>
+                        <h3>Jewellery &amp; Collection Ledger v1.0 — our quietest app, finally ready</h3>
+                        <p>A private museum in your pocket. Encrypted photos, valuation history, insurance export, and a paper trail that lives only on your device.</p>
+                    </div>
+                    <div class="side">
+                        <span class="tag">5 min read</span>
+                        <span class="arrow">&rarr;</span>
+                    </div>
+                </a>
+                <a href="contact.html" class="news-item reveal">
+                    <div class="date">
+                        <span class="d">21</span>
+                        May · 2025
+                    </div>
+                    <div class="content">
+                        <div class="meta">
+                            <span class="tag">STUDIO</span>
+                            <span class="tag">PROCESS</span>
+                        </div>
+                        <h3>Why we accept a maximum of four commissions at any one time</h3>
+                        <p>A note on capacity, on quality, and on what it actually means to do work you are willing to put your name on.</p>
+                    </div>
+                    <div class="side">
+                        <span class="tag">3 min read</span>
+                        <span class="arrow">&rarr;</span>
+                    </div>
+                </a>
+                <a href="contact.html" class="news-item reveal">
+                    <div class="date">
+                        <span class="d">08</span>
+                        May · 2025
+                    </div>
+                    <div class="content">
+                        <div class="meta">
+                            <span class="tag">WRITING</span>
+                            <span class="tag">ENGINEERING</span>
+                        </div>
+                        <h3>Generative ambient pads: building a synth with no presets</h3>
+                        <p>A technical walk-through of the synthesis graph behind our latest ambient instrument, and the philosophy of variation that drives it.</p>
+                    </div>
+                    <div class="side">
+                        <span class="tag">14 min read</span>
+                        <span class="arrow">&rarr;</span>
+                    </div>
+                </a>
+                <a href="contact.html" class="news-item reveal">
+                    <div class="date">
+                        <span class="d">24</span>
+                        Apr · 2025
+                    </div>
+                    <div class="content">
+                        <div class="meta">
+                            <span class="tag">RELEASE</span>
+                            <span class="tag">iOS</span>
+                        </div>
+                        <h3>Credentials &amp; Expiry Notifier v1.3 — biometric vault unlock</h3>
+                        <p>Your passport renewal reminders, now guarded by Face ID. The vault is encrypted with the secure enclave and never leaves the device.</p>
+                    </div>
+                    <div class="side">
+                        <span class="tag">4 min read</span>
+                        <span class="arrow">&rarr;</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-top">
+                <div class="footer-col">
+                    <a href="index.html" class="brand" style="margin-bottom:20px;">
+                        <img class="brand-logo" src="images/logo.svg" alt="">
+                        <span class="brand-name">css<span>hichuang</span></span>
+                    </a>
+                    <p>An independent R&amp;D studio from Sheffield, UK - building privacy-first digital instruments for creators, collectors, and quiet technologists worldwide.</p>
+                    <p style="font-family: var(--mono); font-size: 12px; color: var(--text-3);">Sheffield Digital Campus &middot; Technology Park<br>United Kingdom</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Studio</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="advantages.html">Advantages</a></li>
+                        <li><a href="news.html">Studio Notes</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Practice</h4>
+                    <ul>
+                        <li><a href="services.html#products">Our products</a></li>
+                        <li><a href="services.html#method">Method</a></li>
+                        <li><a href="advantages.html">Capabilities</a></li>
+                        <li><a href="contact.html">Commissions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="mailto:contact@csshichuang.com">contact@csshichuang.com</a></li>
+                        <li><a href="mailto:support@csshichuang.com">support@csshichuang.com</a></li>
+                    </ul>
+                    <div class="status-pill" style="margin-top:24px;">
+                        <span class="status-dot"></span>
+                        <span>Studio open &middot; GMT</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div>&copy; <span data-year>2025</span> csshichuang.com &mdash; All rights reserved.</div>
+                <div class="links">
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
